@@ -2,6 +2,6 @@
 
 ### [Steering Committee Meetings & Presentations](https://github.com/HWO-GOMAP-Working-Groups/GOMAP-Synergies/wiki/Meetings)
 
-### [HWO Lessons Learned Task] ()
+### [HWO Lessons Learned Task] (https://github.com/HWO-GOMAP-Working-Groups/GOMAP-Synergies/wiki/HWO-Lessons-Learned-Task)
 
 ### [HWO Technology Synergies Task] ()
