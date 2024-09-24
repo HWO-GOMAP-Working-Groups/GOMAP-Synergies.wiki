@@ -14,7 +14,18 @@ Co-Chairs:
 * Jim Oschmann, Marinus Consulting LLC
 
 Steering Committee:
-* TBD
+* Jon Arenberg (Northrop Grumman)
+* Jaya Bajpayee (NASA ARC)
+* José Antonio Caballero (Centro de Astrobiología)
+* Mark Matsumura (NASA GSFC)
+* Margaret Meixner (NASA JPL)
+* Alison Nordt (Lockheed Martin)
+* David Pooley (Trinity University)
+* Bryan Robinson (MIT-LL)
+* Kristin Shahady (Astroscale)
+* Grant Tremblay (Harvard SAO)
+* Conrad Wells (Unaffiliated)
+* Greg Wirth (BAE Systems, Space and Mission Systems)
 
 ## Sub-Groups
 The GOMAP-Synergies WG has no SGs at this time.
