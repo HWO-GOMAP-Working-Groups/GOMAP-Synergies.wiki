@@ -1,14 +1,11 @@
-This is a pre-pended running record of meeting agendas and notes for the GOMAP Synergies working group.
+This is a running record of meeting agendas and notes for the GOMAP Synergies WG LL Task.
 
-## March
+## September
 
-#### March 22, 2024
+#### September 23, 2024
 
-Met with HWO-GOMAP Program Scientist and Program Executive to go over GitHub.
+Meeting 1 focused on Organization of the Lessons Learned database. 
+[Here](https://drive.google.com/drive/folders/1DwUoHpgj4WihFozSrwsBzJwK58ssoV11?usp=drive_link) is a link to the presentation.
 
 
-#### March 11-13, 2024
 
-WG gave presentation at HWO March F2F in Pasadena.
-
-[Here](https://drive.google.com/file/d/1-Xhy38X9hfDo7W2Z9dY_Ia0s12SbACDW/view?usp=sharing) is a link to the presentation.
