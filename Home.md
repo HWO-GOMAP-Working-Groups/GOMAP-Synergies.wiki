@@ -11,7 +11,7 @@ Meeting materials and notes are posted on the [Meetings](https://github.com/HWO-
 
 Co-Chairs:
 * Jessica Gaskin, NASA MSFC, jessica.gaskin@nasa.gov
-* Jim Oschmann, Marinus Consulting LLC, mailto:jim@marinus-llc.com
+* Jim Oschmann, Marinus Consulting LLC, jim@marinus-llc.com
 
 Steering Committee:
 * Jon Arenberg, Northrop Grumman, jon.arenberg@ngc.com
