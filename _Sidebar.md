@@ -1,3 +1,3 @@
 ## [GOMAP-Synergies Home](https://github.com/HWO-GOMAP-Working-Groups/GOMAP-Synergies/wiki)
 
-### [Meetings](https://github.com/HWO-GOMAP-Working-Groups/GOMAP-Synergies/wiki/Meetings)
+### [Steering Committee Meetings & Presentations](https://github.com/HWO-GOMAP-Working-Groups/GOMAP-Synergies/wiki/Meetings)
