@@ -10,22 +10,22 @@ Meeting materials and notes are posted on the [Meetings](https://github.com/HWO-
 ## Team
 
 Co-Chairs:
-* Jessica Gaskin, NASA MSFC
-* Jim Oschmann, Marinus Consulting LLC
+* Jessica Gaskin, NASA MSFC, jessica.gaskin@nasa.gov
+* Jim Oschmann, Marinus Consulting LLC, mailto:jim@marinus-llc.com
 
 Steering Committee:
-* Jon Arenberg (Northrop Grumman)
-* Jaya Bajpayee (NASA ARC)
-* José Antonio Caballero (Centro de Astrobiología)
-* Mark Matsumura (NASA GSFC)
-* Margaret Meixner (NASA JPL)
-* Alison Nordt (Lockheed Martin)
-* David Pooley (Trinity University)
-* Bryan Robinson (MIT-LL)
-* Kristin Shahady (Astroscale)
-* Grant Tremblay (Harvard SAO)
-* Conrad Wells (Unaffiliated)
-* Greg Wirth (BAE Systems, Space and Mission Systems)
+* Jon Arenberg, Northrop Grumman, jon.arenberg@ngc.com
+* Jaya Bajpayee, NASA ARC, jaya.bajpayee@nasa.gov
+* José Antonio Caballero, Centro de Astrobiología, c4b4llero@gmail.com
+* Mark Matsumura, NASA GSFC, mark.m.matsumura@nasa.gov
+* Margaret Meixner, NASA JPL, margaret.meixner@jpl.nasa.gov
+* Alison Nordt, Lockheed Martin, alison.a.nordt@lmco.com
+* David Pooley, Trinity University, dpooley@trinity.edu
+* Bryan Robinson MIT-LL, brobinson@ll.mit.edu
+* Kristin Shahady Astroscale, k.shahady@astroscale-us.com
+* Grant Tremblay, Harvard SAO, grant.tremblay@cfa.harvard.edu
+* Conrad Wells, Unaffiliated, conradoptics@gmail.com
+* Greg Wirth, BAE Systems, gregory.wirth@baesystems.us
 
 ## Sub-Groups
 The GOMAP-Synergies WG has no SGs at this time.
