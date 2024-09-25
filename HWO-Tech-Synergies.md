@@ -5,7 +5,7 @@ This is a running record of meeting agendas and notes for the Tech Synergies wor
 
 Organizational meeting
 
-[Here](https://drive.google.com/drive/folders/1xzR5e6b_jn_L-uCLcE9Bjg097b_n5yau?usp=drive_link) is a link to the presentation.
+[Here](https://drive.google.com/drive/folders/1UBdDKqVMsYvJbath9nr_wKOTr0A1vdDv?usp=drive_link) is a link to the presentation.
 
 #### July 26, 2024
 
@@ -23,4 +23,4 @@ Meeting 2 - Review of Tech Gaps
 
 Meeting 3 - White paper organization and Section Leads
 
-[Here](https://drive.google.com/drive/folders/14juCArhWB2a7pCI0yxjt3iJmWDFisr8o?usp=drive_link) is a link to the presentation.
+[Here](https://drive.google.com/drive/folders/1hqdquLN0y1Hb7qrfcjqHqVYQJR7kjf3y?usp=drive_link) is a link to the presentation.
