@@ -44,6 +44,8 @@ Meeting 6 - Conflict of Interest Concerns & Path Forward
 [Here](https://drive.google.com/drive/folders/1-Qz1Kg2mD7bG9H1guQNdC12hdJsEo4j9?usp=drive_link) is a link to the presentation.
 
 
+Tech Synergies White Paper / Publication Formulation Folder
+
 #### Tech Synergies White Paper Drafts, Section Assignments, Instructions to Authors 
 
 [Here](https://drive.google.com/drive/folders/1DmlD8n8wy6tz5vM3xBZqCuQCDjDGZS_8?usp=drive_link) 
