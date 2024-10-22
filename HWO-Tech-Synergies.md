@@ -21,7 +21,7 @@ Meeting 2 - Review of Tech Gaps
 
 #### August 23, 2024
 
-Meeting 3 - White paper organization and Section Leads
+Meeting 3 - Tech Gaps and Consolidating Products
 
 [Here](https://drive.google.com/drive/folders/1hqdquLN0y1Hb7qrfcjqHqVYQJR7kjf3y?usp=drive_link) is a link to the presentation.
 
