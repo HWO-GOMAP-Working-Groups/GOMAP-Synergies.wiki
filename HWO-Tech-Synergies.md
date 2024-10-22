@@ -19,8 +19,26 @@ Meeting 2 - Review of Tech Gaps
 
 [Here](https://drive.google.com/drive/folders/14juCArhWB2a7pCI0yxjt3iJmWDFisr8o?usp=drive_link) is a link to the presentation.
 
-#### September 10, 2024
+#### August 23, 2024
 
 Meeting 3 - White paper organization and Section Leads
+
+[Here](https://drive.google.com/drive/folders/1hqdquLN0y1Hb7qrfcjqHqVYQJR7kjf3y?usp=drive_link) is a link to the presentation.
+
+#### September 10, 2024
+
+Meeting 4 - New Members and Writing Asignments
+
+[Here](https://drive.google.com/drive/folders/1hqdquLN0y1Hb7qrfcjqHqVYQJR7kjf3y?usp=drive_link) is a link to the presentation.
+
+#### October 7, 2024
+
+Meeting 5 - Revised Writing Assignments & Instructions to Writers
+
+[Here](https://drive.google.com/drive/folders/1hqdquLN0y1Hb7qrfcjqHqVYQJR7kjf3y?usp=drive_link) is a link to the presentation.
+
+#### October 11, 2024
+
+Meeting 6 - Conflict of Interest Concerns & Path Forward
 
 [Here](https://drive.google.com/drive/folders/1hqdquLN0y1Hb7qrfcjqHqVYQJR7kjf3y?usp=drive_link) is a link to the presentation.
