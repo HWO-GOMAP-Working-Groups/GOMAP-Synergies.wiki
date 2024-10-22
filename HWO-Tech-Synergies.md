@@ -45,9 +45,9 @@ Meeting 6 - Conflict of Interest Concerns & Path Forward
 
 
 
-### Tech Synergies White Paper/Publication
+### Tech Synergies Publication
 
-#### Tech Synergies White Paper Drafts, Section Assignments, Instructions to Authors 
+#### Drafts, Section Assignments, Instructions to Authors 
 
 [Here](https://drive.google.com/drive/folders/1DmlD8n8wy6tz5vM3xBZqCuQCDjDGZS_8?usp=drive_link) 
 
